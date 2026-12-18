@@ -22,6 +22,7 @@ nav a{color:#fbeee0;text-decoration:none;margin-left:18px;font-weight:500}
 .hero .wrap{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:28px;align-items:center;padding-block:44px 56px}
 .hero h1{font-size:clamp(36px,6vw,58px)}
 .hero p{font-size:17px;max-width:520px;color:#f6dccb}
+.banner{width:100%;height:auto;display:block;border-radius:18px;box-shadow:0 20px 50px rgba(0,0,0,.45)}
 .curtain{width:100%;height:400px;cursor:pointer;border-radius:18px;box-shadow:0 20px 50px rgba(0,0,0,.45);touch-action:manipulation}
 .cl,.cr{transform-box:view-box}
 .cl{transform-origin:0 0}.cr{transform-origin:400px 0}
@@ -108,20 +109,7 @@ footer{background:var(--red2);color:#e9cfc1;padding:24px 0;font-size:14px}
     <p>Sunday nights of Nigerian theatre from 20 December to 31 January, two showings each, at 5PM and 7PM. Book online early and pay less than at the door.</p>
     <a class="btn" href="#book">Get tickets</a>
   </div>
-  <svg class="curtain" id="stage" viewBox="0 0 400 320" role="img" aria-label="Theatre stage with red curtains and a spotlight; tap to make the curtains sway" tabindex="0">
-    <defs>
-      <linearGradient id="cg" x1="0" x2="1"><stop offset="0" stop-color="#7a0b1c"/><stop offset=".25" stop-color="#c41f36"/><stop offset=".5" stop-color="#8f1226"/><stop offset=".75" stop-color="#d0283f"/><stop offset="1" stop-color="#7a0b1c"/></linearGradient>
-    </defs>
-    <rect x="0" y="0" width="400" height="320" fill="#2b040b"/>
-    <path d="M200 40 L130 320 L270 320 Z" fill="#f7d58a" opacity=".22"/>
-    <ellipse cx="200" cy="292" rx="110" ry="15" fill="#f7d58a" opacity=".35"/>
-    <rect x="20" y="272" width="360" height="48" fill="#4a1a10"/>
-    <g fill="#2b040b"><circle cx="182" cy="248" r="10"/><rect x="174" y="258" width="16" height="22" rx="6"/><circle cx="220" cy="245" r="10"/><rect x="212" y="255" width="16" height="25" rx="6"/></g>
-    <g class="cl"><path d="M0 0 H168 C150 70 182 150 150 230 C142 262 150 290 136 320 H0 Z" fill="url(#cg)"/><path d="M40 0 C52 110 30 220 44 320 M88 0 C100 110 80 220 92 320 M132 0 C138 90 128 200 118 320" stroke="#6a0918" stroke-width="5" fill="none" opacity=".7"/></g>
-    <g class="cr"><path d="M400 0 H232 C250 70 218 150 250 230 C258 262 250 290 264 320 H400 Z" fill="url(#cg)"/><path d="M360 0 C348 110 370 220 356 320 M312 0 C300 110 320 220 308 320 M268 0 C262 90 272 200 282 320" stroke="#6a0918" stroke-width="5" fill="none" opacity=".7"/></g>
-    <path d="M0 0 H400 V36 C340 58 270 42 200 56 C130 42 60 58 0 36 Z" fill="#e3a72f"/>
-    <path d="M0 36 C60 58 130 42 200 56 C270 42 340 58 400 36" stroke="#b07c17" stroke-width="3" fill="none"/>
-  </svg>
+  <img class="banner" src="img/imeobi-powered-by-ikolomuo-media.jpg" alt="Imeobi Theatre, a wholesome Igbo cultural experience, powered by Ikolomuo Media" width="1302" height="924">
 </div></div>
 
 <section id="shows"><div class="wrap">
@@ -149,9 +137,9 @@ footer{background:var(--red2);color:#e9cfc1;padding:24px 0;font-size:14px}
     <div class="total" id="total">₦0</div>
     <label for="nm">Full name</label><input id="nm" autocomplete="name">
     <label for="ph">WhatsApp number</label><input id="ph" inputmode="tel" autocomplete="tel">
-    <button class="btn" id="pay">Continue to payment</button>
+    <button class="btn" id="pay">Book now</button>
     <div class="done" id="done"></div>
-    <p class="note">Your e-ticket with a QR code arrives on WhatsApp and email after payment, and is scanned at the gate.</p>
+    <p class="note">Pay by bank transfer to <strong>Ikolomuo Media, Fidelity Bank, 5601145739</strong>, then send your booking and transfer receipt on WhatsApp to <a href="https://wa.me/2349029350918" style="color:inherit">0902 935 0918</a>. Your seat is confirmed on WhatsApp.</p>
   </aside>
 </div></section>
 
@@ -173,12 +161,12 @@ footer{background:var(--red2);color:#e9cfc1;padding:24px 0;font-size:14px}
     <div><h3 style="font-size:21px">When</h3><p>Every Sunday. Two shows (5pm and 7pm). Doors open 30 minutes before showing.</p></div>
     <div><h3 style="font-size:21px">Restaurant</h3><p>Igbo cuisine, open every day: roasted yam and plantain with native pepper sauce or ugba sauce, roasted goat meat or chicken, fresh palm wine (nkwu enu) and native Igbo rice.</p></div>
     <div><h3 style="font-size:21px">Follow us</h3><p><a href="https://www.facebook.com/share/1CbL1NdhbK/" target="_blank" rel="noopener" style="color:inherit">Facebook</a> · <a href="https://www.tiktok.com/@imeobitheatre" target="_blank" rel="noopener" style="color:inherit">TikTok</a></p></div>
-    <div><h3 style="font-size:21px">Tickets</h3><p>VIP ₦100,000 · Premium ₦20,000 · Regular ₦3,000. Children and group rates on request.</p></div>
+    <div><h3 style="font-size:21px">Tickets</h3><p>VIP ₦100,000 · Premium ₦20,000 · Regular ₦3,000. Children and group rates on request.</p><p>Bookings on WhatsApp: <a href="https://wa.me/2349029350918" target="_blank" rel="noopener" style="color:inherit">0902 935 0918</a><br>Pay to: Ikolomuo Media, Fidelity Bank, 5601145739</p></div>
   </div>
-  <p class="note">Prices, plays and dates are set by Imeobi Theatre. Site by <a href="https://techfaculty.ng">Tech Faculty</a>.</p>
+  <p class="note">Imeobi Theatre is powered by Ikolomuo Media. Prices, plays and dates are set by Imeobi Theatre. Site by <a href="https://techfaculty.ng">Tech Faculty</a>.</p>
 </div></section>
 
-<footer><div class="wrap">Imeobi Theatre · Nnewi · <a href="https://www.facebook.com/share/1CbL1NdhbK/" target="_blank" rel="noopener" style="color:inherit">Facebook</a> · <a href="https://www.tiktok.com/@imeobitheatre" target="_blank" rel="noopener" style="color:inherit">TikTok</a> · Ticketing by Tech Faculty (techfaculty.ng)</div></footer>
+<footer><div class="wrap">Imeobi Theatre · Powered by Ikolomuo Media · Nnewi · Bookings <a href="https://wa.me/2349029350918" style="color:inherit">0902 935 0918</a> · <a href="https://www.facebook.com/share/1CbL1NdhbK/" target="_blank" rel="noopener" style="color:inherit">Facebook</a> · <a href="https://www.tiktok.com/@imeobitheatre" target="_blank" rel="noopener" style="color:inherit">TikTok</a> · Ticketing by Tech Faculty (techfaculty.ng)</div></footer>
 
 <script>
 {
@@ -228,15 +216,10 @@ document.addEventListener('click',e=>{
  else if(b.dataset.t){st.time=b.dataset.t;paint();}
  else if(b.dataset.p){st.q[b.dataset.p]=(st.q[b.dataset.p]||0)+1;paint();}
  else if(b.dataset.m){st.q[b.dataset.m]=Math.max(0,(st.q[b.dataset.m]||0)-1);paint();}
- else if(b.id==='pay'){const d=$('done');const any=Object.values(st.q).some(Boolean);d.style.display='block';d.textContent=any?'Online payment opens soon: you will pay by card, transfer or USSD and get your e-ticket on WhatsApp.':'Add at least one ticket or food voucher first.';}
+ else if(b.id==='pay'){const d=$('done');const any=Object.values(st.q).some(Boolean);d.style.display='block';if(!any){d.textContent='Add at least one ticket or food voucher first.';return;}const s=shows.find(x=>x.id===st.show);let tot=0;const items=[...tiers,...food].filter(x=>st.q[x.id]).map(x=>{const n=st.q[x.id],p=x.food?x.price:x.early;tot+=p*n;return n+' x '+x.name+' ('+ng(p*n)+')'});const nm=$('nm').value.trim(),ph=$('ph').value.trim();const msg='Imeobi Theatre booking\n'+s.play+', '+s.date+', '+st.time+'\n'+items.join('\n')+'\nTotal: '+ng(tot)+(nm?'\nName: '+nm:'')+(ph?'\nWhatsApp: '+ph:'')+'\nI have paid by transfer to Ikolomuo Media (Fidelity Bank, 5601145739). Receipt attached.';const url='https://wa.me/2349029350918?text='+encodeURIComponent(msg);d.innerHTML='<strong>Total: '+ng(tot)+'</strong><br>1. Transfer '+ng(tot)+' to Ikolomuo Media, Fidelity Bank, 5601145739.<br>2. Send your booking and receipt on WhatsApp: <a href="'+url+'" target="_blank" rel="noopener">open WhatsApp (0902 935 0918)</a>.<br>Your seat is confirmed on WhatsApp.';window.open(url,'_blank','noopener');}
 });
 paint();
-const stg=$('stage');
-const sway=()=>{stg.classList.remove('sway');void stg.getBoundingClientRect();stg.classList.add('sway')};
-stg.addEventListener('pointerdown',sway);
-stg.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();sway()}});
-stg.addEventListener('animationend',e=>{if(e.animationName.startsWith('open'))stg.classList.add('ready');if(e.animationName.startsWith('sway'))stg.classList.remove('sway')});
-setTimeout(()=>stg.classList.add('ready'),2000);
+
 }
 </script>
 </body>
